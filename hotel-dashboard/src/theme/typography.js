@@ -1,0 +1,33 @@
+const typography = {
+  fontFamily: "'Poppins', sans-serif",
+
+  h1: {
+    fontSize: "2.5rem",
+    fontWeight: 700,
+  },
+  h2: {
+    fontSize: "2rem",
+    fontWeight: 700,
+  },
+  h3: {
+    fontSize: "1.6rem",
+    fontWeight: 600,
+  },
+  h4: {
+    fontSize: "1.3rem",
+    fontWeight: 600,
+  },
+  h5: {
+    fontSize: "1.15rem",
+    fontWeight: 500,
+  },
+  h6: {
+    fontSize: "1rem",
+    fontWeight: 500,
+  },
+  body1: {
+    fontSize: "1rem",
+  },
+};
+
+export default typography;
